@@ -1,0 +1,16 @@
+Architectures: amd64
+Date: Fri, 27 Nov 2026 12:53:17 +0000
+Label: Exe Runner
+Origin: Exe Runner
+MD5Sum:
+ 3e269e06c93f26546c7da1be5899e3a3             3693 Packages
+ 5113790269c2b70520f37577bb1e7fb1             1145 Packages.gz
+SHA1:
+ 6569e54c9714f33de55c3c9170dc3a0906bf1e39             3693 Packages
+ b71c030439f45996f4ffca33f2a1a3935d6a8c54             1145 Packages.gz
+SHA256:
+ b0d2a3f7c3695fc30eab709ac0d1aa09a40525f5b2b581797af25d4b09acb257             3693 Packages
+ d02b0af2981e9f87c647d2fca0553cad1a313c27150544929f289bb0cf48ec1f             1145 Packages.gz
+SHA512:
+ a5cb0f790fab68c4aa92682f46bf86abbd4a422fc15812b505d58c985a870a867e7a5d02c29a9bf48a7c4c725b684e6c437be286211efb23671509685b39b881             3693 Packages
+ db8348dbecbd9af7b13e0fe6454d5bd5ff1a7a4d39b6ac77e1ff121cbfb6f0e6925edfd1ad14fad8034761d07c85a61b561a0a26ac599c8a75466cfc8d2d55a2             1145 Packages.gz

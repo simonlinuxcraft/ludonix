@@ -1,0 +1,73 @@
+Package: exe-runner
+Version: 0.1.11
+Architecture: all
+Maintainer: simonlinuxcraft <245174420+simonlinuxcraft@users.noreply.github.com>
+Depends: ludonix (>= 0.1.11)
+Filename: ./exe-runner_0.1.11_all.deb
+Size: 1112
+MD5sum: e4bd780e68e471d689457c0df8d9a37d
+SHA1: e8864314ae857dea22412546d79a3771e4c8b753
+SHA256: 49c4b155b1ebc158de5d62267ebed38c7dfcfc5337f879fbe3aaeb2ca086ec8f
+Section: oldlibs
+Priority: optional
+Description: transitional package for Ludonix
+ Exe Runner is now called Ludonix. This package only brings in ludonix and
+ can be removed.
+
+Package: ludonix
+Version: 0.1.17
+Architecture: amd64
+Maintainer: simonlinuxcraft <245174420+simonlinuxcraft@users.noreply.github.com>
+Installed-Size: 20011
+Depends: libc6 (>= 2.39), 7zip, python3, cabextract, unzip, wget, libglib2.0-bin, desktop-file-utils, udisks2, bubblewrap, xdg-utils, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: flatpak, pkexec, gamemode
+Conflicts: ferry
+Breaks: exe-runner (<< 0.1.11)
+Replaces: ferry, exe-runner (<< 0.1.11)
+Filename: ./ludonix_0.1.17_amd64.deb
+Size: 5679302
+MD5sum: cd73f090bcba9dd5f990e71e9849841d
+SHA1: 5b160b952699abd86b1bda6e043befdc230c4be7
+SHA256: 48c38c17f0b06c7a491adbc6a34b81f89a50ec3be1fa054cde36ee48a3ceeb22
+Priority: optional
+Description: Run Windows programs and games on Linux
+ Ludonix reads a Windows program before it runs and picks the way: GE-Proton in a prefix of its own with the runtimes the program needs, a Windows VM for programs with drivers, or a plain explanation for games whose anti-cheat locks Linux out. Installed programs and games show up in a library and in the app menu.
+
+Package: ludonix
+Version: 0.1.18
+Architecture: amd64
+Maintainer: simonlinuxcraft <245174420+simonlinuxcraft@users.noreply.github.com>
+Installed-Size: 20087
+Depends: libc6 (>= 2.39), 7zip, python3, cabextract, unzip, wget, libglib2.0-bin, desktop-file-utils, udisks2, bubblewrap, xdg-utils, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: flatpak, pkexec, gamemode
+Conflicts: ferry
+Breaks: exe-runner (<< 0.1.11)
+Replaces: ferry, exe-runner (<< 0.1.11)
+Filename: ./ludonix_0.1.18_amd64.deb
+Size: 5698668
+MD5sum: 442f5e30f3339f2362b4c45b1c956f07
+SHA1: 1d7ea6aa9824159b1b0e349c42948519d0d6bae7
+SHA256: 52b974e632ffd12d537f683a88f1435d89c37b432f7ab608f93f09486739d00d
+Priority: optional
+Description: Run Windows programs and games on Linux
+ Ludonix reads a Windows program before it runs and picks the way: GE-Proton in a prefix of its own with the runtimes the program needs, a Windows VM for programs with drivers, or a plain explanation for games whose anti-cheat locks Linux out. Installed programs and games show up in a library and in the app menu.
+
+Package: ludonix
+Version: 0.1.19
+Architecture: amd64
+Maintainer: simonlinuxcraft <245174420+simonlinuxcraft@users.noreply.github.com>
+Installed-Size: 20309
+Depends: libc6 (>= 2.39), 7zip, python3, cabextract, unzip, wget, libglib2.0-bin, desktop-file-utils, udisks2, bubblewrap, xdg-utils, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: flatpak, pkexec, gamemode
+Conflicts: ferry
+Breaks: exe-runner (<< 0.1.11)
+Replaces: ferry, exe-runner (<< 0.1.11)
+Filename: ./ludonix_0.1.19_amd64.deb
+Size: 5769082
+MD5sum: 068e17dd38732a6a46d53923df4bb8fe
+SHA1: 69c859f376371bf85a644d3ac24dcbd24dd0afc0
+SHA256: e8dc7567dc3034d8c4b442bbafd8ae8956933438b9c0ef89b24ed817337e1187
+Priority: optional
+Description: Run Windows programs and games on Linux
+ Ludonix reads a Windows program before it runs and picks the way: GE-Proton in a prefix of its own with the runtimes the program needs, a Windows VM for programs with drivers, or a plain explanation for games whose anti-cheat locks Linux out. Installed programs and games show up in a library and in the app menu.
+
